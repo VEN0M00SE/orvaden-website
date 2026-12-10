@@ -1,0 +1,141 @@
+/* ORVADEN — Graphite Precision V8 | additive theme layer; existing layout retained. */
+:root {
+  --ink:#17191b; --ink-2:#222527; --paper:#e8e9e8;
+  --muted:#b4b7ba; --muted-2:#a4aaaf; --line:#41464a;
+  --line-soft:rgba(184,194,201,.15); --blue:#608aa6;
+  --ov-graphite:#222527; --ov-slate:#2d3033; --ov-carbon:#17191b;
+  --ov-link:#9ac4df; --ov-blue-button:#345f7a;
+}
+html,body { background:var(--ov-carbon); color:var(--paper); }
+.site-header,.site-header.scrolled {background:rgba(23,25,27,.98);border-color:var(--line-soft);box-shadow:0 8px 28px #0003;}
+.primary-nav a,.footer-nav a,.footer-nav [data-orvaden-privacy-settings] {color:var(--muted);}
+.header-cta {color:var(--paper);background:#222b32;border-color:#608aa6;}
+.header-cta:hover,.header-cta:focus-visible {color:#fff;background:#345f7a;border-color:#9ac4df;}
+.eyebrow:after,.coming-soon:before {background:var(--blue);}
+.hero {background:var(--ov-carbon);border-bottom-color:var(--line);}
+.hero-backdrop {
+  background:linear-gradient(90deg,#17191bf7 0%,#17191be8 22%,#17191bc9 33%,#17191b54 47%,#17191b09 63%,#17191b00 100%),url(/assets/hero-graphite-precision-v8.jpg) 72% center / cover no-repeat !important;
+  transform:none;
+}
+.hero-backdrop:before {background:none;}
+.hero-backdrop:after {background:linear-gradient(180deg,transparent 68%,#17191b50 100%);}
+.hero-copy {color:var(--paper);text-shadow:0 2px 12px #0006;}
+.hero-copy .eyebrow {color:#bacbd6;}
+.hero h1,.hero h1 span {color:var(--paper);}
+.hero h1 strong {color:#c2d1dc;}
+.hero-lede {color:#d6dadc;}
+.hero .button-primary {background:var(--ov-blue-button);border-color:#608aa6;color:#fff;box-shadow:0 8px 20px #0003;}
+.hero .button-primary:hover,.hero .button-primary:focus-visible {background:#3d6e8b;border-color:#9ac4df;}
+.hero .button-secondary {color:var(--paper);background:#17191b85;border-color:#87949c;}
+.hero .button-secondary:hover,.hero .button-secondary:focus-visible {background:#2d3033;border-color:#e8e9e8;}
+.hero-lockup,.concrete-etch {display:none;}
+.apps {background:linear-gradient(180deg,#222527,#1e2123);border-bottom:1px solid var(--line);}
+.section-heading .eyebrow,.apps .eyebrow,.mission .eyebrow,.shop-standard .eyebrow,.page-hero .eyebrow,.shop-hero .eyebrow {color:#b1c0ca;}
+.section-heading h2,.product h3,.mission h2,.shop-standard h2,.page-hero h1,.shop-hero h1,.prose h2,.prose strong,.support-product h2,.contact-row h2 {color:var(--paper);}
+.section-heading>p:last-child,.product p,.mission-copy p,.shop-standard-inner>p,.page-hero p:not(.eyebrow),.shop-lede,.prose p,.prose li,.support-product p,.contact-row p {color:var(--muted);}
+.product-grid.product-rail {gap:12px;}
+.product-grid.product-rail .product,.product-grid.product-rail .product+.product,.product-grid.product-rail .product:first-child {
+  background:linear-gradient(150deg,#2d3033,#242729);border:1px solid #41464a !important;border-radius:6px;padding-block:20px 14px;
+}
+.product-grid.product-rail .product-icon-frame {background:#17191b;box-shadow:0 12px 26px #0005;}
+/* The Apple-provided artwork is not modified. Padding supplies clear space. */
+.product-grid.product-rail a.store-button.app-store-badge {
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+  padding:10px;min-width:0;min-height:60px;line-height:1;
+  align-self:center;display:inline-flex;align-items:center;justify-content:center;
+  transition:none;transform:none;
+}
+.product-grid.product-rail a.store-button.app-store-badge:hover {background:transparent;border:0;}
+.product-grid.product-rail a.store-button.app-store-badge:focus-visible {outline:2px solid var(--ov-link);outline-offset:0;}
+.app-store-badge img {display:block;width:auto;height:40px;max-width:none;object-fit:contain;filter:none;opacity:1;}
+.coming-soon {color:#b4b7ba;}
+.product-scrollbar:before {background:#41464a;}
+.product-scrollbar-thumb {background:#7894a7;}
+.product-scroll-label {color:#b4b7ba;}
+.mission {background:linear-gradient(100deg,#303336,#272a2d);border-bottom:1px solid var(--line);}
+.mission-copy {border-left-color:#56616a;}
+.foundation {border-bottom-color:var(--line);}
+.foundation-backdrop {background:linear-gradient(90deg,#17191bf5 0%,#17191bcb 40%,#17191b4d 75%,#17191b70 100%),linear-gradient(180deg,#17191b22,#17191b54),url(/assets/flag-subdued-v65a.jpg) center 50% / cover no-repeat;}
+.foundation h2 {color:var(--paper);}
+.foundation-copy>p:last-child {color:#c8ced2;}
+.page-main,.page-content,.shop-page {background:var(--ov-graphite);color:var(--paper);}
+.page-hero,.shop-hero {border-bottom:1px solid var(--line-soft);}
+.page-hero:before {background:linear-gradient(90deg,#222527fa,#222527e6 56%,#2225278c),url(/assets/hero-concrete-Dlggpe9p.jpg) center 43% / cover no-repeat;filter:saturate(.35) brightness(.83);}
+.shop-backdrop {background:linear-gradient(90deg,#222527fa 0%,#222527e6 43%,#22252787 76%,#222527b8 100%),url(/assets/hero-concrete-Dlggpe9p.jpg) 64% center / cover no-repeat;filter:saturate(.35) brightness(.83);}
+.shop-standard {background:linear-gradient(90deg,#303336,#242729);border-bottom:1px solid var(--line-soft);}
+.shop-note,.prose .effective {color:var(--muted-2);}
+.prose a {color:var(--ov-link);border-bottom-color:#608aa6;}
+.prose section,.support-grid,.contact-grid,.support-product,.contact-row {border-color:var(--line-soft);}
+.contact-link {background:#2d3033;color:var(--paper);border-color:#626b72;}
+.contact-link:hover,.contact-link:focus-visible {background:#41464a;border-color:#b4b7ba;}
+.site-footer {background:var(--ov-carbon);border-top:1px solid var(--line-soft);}
+.footer-brand p,.footer-meta {color:#a4aaaf;}
+.footer-meta span:first-child {color:var(--muted);}
+/* Consent presentation only. No changes to consent logic, choices, or tracking. */
+.ov-analytics-panel {background:#222527;color:#e8e9e8;border-color:#626b72;}
+.ov-analytics-panel h2 {color:#e8e9e8;}
+.ov-analytics-panel p,.ov-analytics-panel .ov-analytics-current,.ov-analytics-panel .ov-analytics-preview {color:#c7cbd0;}
+.ov-analytics-panel a {color:var(--ov-link);}
+.ov-analytics-panel .ov-analytics-current:not(:empty) {background:#2d3033;border-color:#626b72;color:#e8e9e8;}
+.ov-analytics-actions button {background:#2d3033;border-color:#879198;color:#e8e9e8;}
+.ov-analytics-actions button:hover {background:#41464a;border-color:#b4b7ba;}
+.ov-analytics-panel :focus-visible,[data-orvaden-privacy-settings]:focus-visible {outline-color:var(--ov-link);}
+@media(max-width:980px){
+  .site-header,.site-header.scrolled,.primary-nav {background:#17191bfa;}
+  .primary-nav a {color:#d0d5d8;border-bottom-color:var(--line-soft);}
+  /* Keep the original office image intact; use a lower right crop on mobile. */
+  .hero,.hero-grid {min-height:760px;}
+  .hero-backdrop {background:linear-gradient(180deg,#17191b 0%,#17191b 45%,#17191be8 52%,#17191b40 65%,#17191b00 82%),url(/assets/hero-graphite-precision-v8.jpg) 83% bottom / auto 58% no-repeat,#17191b !important;}
+  .hero-copy {padding-top:92px;}
+  .hero-copy .eyebrow,.hero-lede {color:#d6dadc;}
+  .mission-copy {border-top-color:#56616a;}
+}
+@media(max-width:600px){
+  .hero,.hero-grid {min-height:720px;}
+  .hero-copy {padding-top:84px;}
+  .hero h1 {font-size:clamp(2.6rem,11vw,3.8rem);}
+  .hero-backdrop {background:linear-gradient(180deg,#17191b 0%,#17191b 48%,#17191bf0 55%,#17191b38 70%,#17191b00 88%),url(/assets/hero-graphite-precision-v8.jpg) 82% bottom / auto 50% no-repeat,#17191b !important;}
+  .foundation-backdrop {background:linear-gradient(90deg,#17191bf5,#17191b95),url(/assets/flag-subdued-v65a.jpg) 48% center / cover no-repeat;}
+  .product-grid.product-rail .product {padding:20px 16px 10px;}
+}
+
+/* ORVADEN V8 UNANNOUNCED CARDS */
+.product-grid.product-rail .product.product-unannounced {
+  justify-content:flex-start;
+  align-items:center;
+  text-align:center;
+}
+/* Inherit the same responsive frame dimensions as the three live apps. */
+.product-grid.product-rail .product-unannounced .product-icon-frame {
+  background:linear-gradient(145deg,#282c30,#111416);
+  border:1px solid #454d53;
+}
+.product-grid.product-rail .product-unannounced .product-icon {
+  object-fit:contain;
+  padding:10%;
+  opacity:.92;
+}
+.product-grid.product-rail .product-unannounced .unannounced-status {
+  margin-top:auto;
+  min-height:60px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+}
+.product-unannounced .unannounced-status span {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:40px;
+  padding:8px 12px;
+  border:1px solid #647f91;
+  border-radius:4px;
+  background:#303c45;
+  color:#d9e7ef;
+  font-size:.67rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  line-height:1.2;
+  text-transform:uppercase;
+}
