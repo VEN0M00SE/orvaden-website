@@ -1,0 +1,81 @@
+/* ORVADEN V9 Phase 1 — additive structure layer. V8 imagery and palette retained. */
+.primary-nav a[aria-current="page"], .footer-nav a[aria-current="page"] { color:var(--paper); font-weight:600; }
+.primary-nav a[aria-current="page"] { text-decoration:underline; text-decoration-color:var(--blue); text-underline-offset:7px; }
+.footer-nav { flex-wrap:wrap; gap:14px 22px; }
+.footer-inner { gap:24px; }
+.v9-section { padding-block:clamp(40px,5vw,72px); }
+.v9-section h2,.v9-feature h2 { font-family:var(--display); font-weight:500; letter-spacing:-.035em; line-height:1.15; font-size:clamp(1.8rem,3vw,2.9rem); margin:0 0 12px; color:var(--paper); }
+.v9-section p,.v9-feature p { color:var(--muted); }
+.v9-heading-row { display:flex; align-items:flex-end; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:26px; }
+.v9-heading-row .section-heading { margin:0; }
+.v9-link { color:var(--ov-link); font-weight:600; font-size:.85rem; display:inline-flex; align-items:center; gap:9px; padding:8px 0; }
+.v9-link:hover { color:#fff; text-decoration:underline; }
+.v9-link:focus-visible,.primary-nav a:focus-visible,.footer-nav a:focus-visible { outline:2px solid var(--ov-link); outline-offset:4px; }
+/* Retain V8's approved product-card and official badge styles, but replace the rail with a grid. */
+.product-grid.product-rail.v9-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); overflow:visible; scroll-snap-type:none; margin:0; padding:0; border:0; gap:16px; }
+.product-grid.product-rail.v9-grid .product { min-width:0; min-height:290px; padding:24px 18px 14px; display:flex; flex-direction:column; align-items:center; text-align:center; border:1px solid #41464a !important; }
+.product-grid.product-rail.v9-grid .product-icon-frame { margin:0 0 14px; }
+.product-grid.product-rail.v9-grid .product p { margin:0 0 14px; max-width:260px; padding:0; }
+.product-grid.product-rail.v9-grid .store-button { margin-top:auto; }
+.product-grid.product-rail.v9-grid.v9-future-grid { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:820px; }
+.v9-catalog .page-hero:before { background:radial-gradient(ellipse at 88% 20%,#38505e45,transparent 58%),linear-gradient(120deg,#222527,#30363a); filter:none; }
+.v9-catalog .page-content { padding-top:0; padding-bottom:0; }
+.v9-future { border-top:1px solid var(--line); }
+.v9-feature { background:linear-gradient(115deg,#2d3033,#222527); border-bottom:1px solid var(--line); }
+.v9-feature-inner { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:32px; padding-block:clamp(36px,5vw,66px); }
+.v9-feature .eyebrow,.v9-section .eyebrow { color:#b1c0ca; }
+.v9-feature p:not(.eyebrow) { max-width:620px; margin:0 0 12px; }
+.v9-feature .v9-feature-action { justify-self:end; }
+.v9-feature .button-primary { background:var(--ov-blue-button); border-color:#608aa6; color:#fff; }
+.v9-mission-copy { display:block; }
+.v9-mission-copy .v9-link { margin-top:10px; }
+.v9-foundation-link { margin-top:12px; }
+.v9-values { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.v9-value { background:#2d3033; border:1px solid #41464a; padding:24px; border-radius:6px; }
+.v9-value h3 { margin:0 0 10px; font-family:var(--display); font-size:1.25rem; font-weight:600; }
+.v9-value p { margin:0; font-size:.94rem; line-height:1.6; }
+.v9-about .foundation { min-height:clamp(310px,30vw,440px); }
+.v9-about .foundation h1 { font-family:var(--display); font-size:clamp(2.3rem,4.4vw,4.2rem); font-weight:500; line-height:1.08; margin:0 0 18px; letter-spacing:-.035em; color:var(--paper); }
+.v9-about .foundation-copy { max-width:760px; }
+@media(max-width:980px) {
+  .v9-feature-inner { grid-template-columns:1fr; gap:14px; }
+  .v9-feature .v9-feature-action { justify-self:start; }
+  .product-grid.product-rail.v9-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .v9-values { grid-template-columns:1fr; }
+  .v9-about .foundation { min-height:360px; }
+  .primary-nav:not(.open) { visibility:hidden; }
+  .primary-nav.open { visibility:visible; }
+}
+@media(max-width:600px) {
+  .product-grid.product-rail.v9-grid,.product-grid.product-rail.v9-grid.v9-future-grid { grid-template-columns:1fr; }
+  .product-grid.product-rail.v9-grid .product { min-height:260px; }
+  .v9-feature .v9-feature-action { width:100%; }
+  .v9-value { padding:20px; }
+}
+
+/* ORVADEN V9 CONTENT REFINEMENT */
+.v9-home-links { background:linear-gradient(110deg,#2d3033,#222527); border-bottom:1px solid var(--line); }
+.v9-home-links-inner { display:grid; grid-template-columns:1fr 1fr; padding-block:clamp(26px,3.5vw,46px); gap:clamp(22px,4vw,64px); }
+.v9-home-link+ .v9-home-link { border-left:1px solid var(--line); padding-left:clamp(22px,4vw,64px); }
+.v9-home-link h2 { font-family:var(--display); font-weight:500; font-size:clamp(1.35rem,2vw,1.85rem); margin:0 0 6px; letter-spacing:-.025em; }
+.v9-home-link p { color:var(--muted); margin:0 0 4px; }
+.v9-home-link .v9-link { min-height:44px; }
+#mission,#foundation { scroll-margin-top:85px; }
+.v9-catalog .page-hero { min-height:220px; }
+.v9-catalog .page-content { padding-block:clamp(32px,4vw,58px); }
+.v9-catalog .product-grid.product-rail.v9-grid .product { min-height:345px; }
+.v9-catalog .product-grid.product-rail.v9-grid .product p { max-width:315px; }
+.v9-catalog .v9-catalog-links { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 18px; margin-top:5px; }
+.v9-catalog .v9-catalog-links a { color:var(--ov-link); font-size:.78rem; padding:9px 0; }
+.v9-catalog .v9-catalog-links a:hover { text-decoration:underline; }
+.v9-catalog .v9-catalog-links a:focus-visible,.product-scrollbar:focus-visible { outline:2px solid var(--ov-link); outline-offset:4px; }
+.v9-about .foundation-copy p { max-width:560px; color:#c8ced2; }
+.v9-about .v9-values { margin-top:24px; }
+.v9-about .v9-section { padding-bottom:clamp(40px,5vw,72px); }
+@media(max-width:600px){
+  .v9-home-links-inner { grid-template-columns:1fr; gap:20px; }
+  .v9-home-link+ .v9-home-link { border-left:0; border-top:1px solid var(--line); padding:20px 0 0; }
+  .v9-catalog .product-grid.product-rail.v9-grid .product { min-height:290px; }
+}
+
+.v9-visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }

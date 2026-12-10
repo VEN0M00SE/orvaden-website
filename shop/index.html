@@ -17,13 +17,15 @@
   <link rel="stylesheet" href="/assets/orvaden-analytics-v1.css" />
   <script defer src="/assets/orvaden-analytics-v1.js"></script>
   <link rel="stylesheet" href="/assets/orvaden-graphite-v8.css" />
+  <link rel="stylesheet" href="/assets/orvaden-navigation-v9.css" />
+  <link rel="stylesheet" href="/assets/orvaden-shop-v9.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" data-header>
-    <div class="header-inner shell shell-wide">
-      <a class="brand" href="../" aria-label="ORVADEN home">
+    <div class="header-inner frame">
+      <a class="brand" href="/" aria-label="ORVADEN home">
         <img src="/assets/orvaden-wordmark-Bmb8qKEH.png" alt="ORVADEN" />
       </a>
 
@@ -32,55 +34,46 @@
       </button>
 
       <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation" data-nav>
-        <a href="../#apps">Apps</a>
-        <a href="./" aria-current="page">Shop</a>
-        <a href="../#mission">Mission</a>
-        <a href="../support/">Support</a>
-        <a href="../privacy/">Privacy</a>
-        
+        <a href="/">Home</a>
+        <a href="/apps/">Apps</a>
+        <a href="/shop/" aria-current="page">Shop</a>
+        <a href="/about/">About</a>
+        <a href="/support/">Support</a>
       </nav>
 
-      <a class="header-cta" href="../#apps">Explore Apps <span aria-hidden="true">→</span></a>
+      <a class="header-cta" href="/apps/">Explore Apps <span aria-hidden="true">→</span></a>
     </div>
   </header>
 
   <main id="main" class="page-main shop-page">
-    <section class="shop-hero">
+    <section class="shop-hero v9-shop-reveal" aria-labelledby="shop-title">
       <div class="shop-backdrop" aria-hidden="true"></div>
       <div class="shell shop-hero-inner">
-        <p class="eyebrow">ORVADEN Shop</p>
-        <h1>Something solid<br />is taking shape.</h1>
-        <p class="shop-lede">ORVADEN is developing physical tools with the same approach as our software: practical, deliberate, and built for real-world use.</p>
-        <div class="shop-rule" aria-hidden="true"></div>
-        <p class="shop-note">The Shop will open when the first product is ready. Not before.</p>
+        <div class="shop-copy">
+          <h1 id="shop-title">Some things are worth keeping under wraps.</h1>
+          <p class="shop-lede">We’re working on what’s next. You’ll see it here when it’s ready.</p>
+        </div>
       </div>
     </section>
 
-    <section class="shop-standard">
-      <div class="shell shop-standard-inner">
-        <div>
-          <p class="eyebrow">Our standard</p>
-          <h2>Practical tools.<br />Serious standards.</h2>
-        </div>
-        <p>We are not filling a catalog for the sake of having one. Physical products will appear here when the design, testing, and production are ready to carry the ORVADEN name.</p>
-      </div>
-    </section>
+
   </main>
 
   <footer class="site-footer">
-    <div class="shell shell-wide footer-inner">
+    <div class="frame footer-inner">
       <div class="footer-brand">
         <img src="/assets/orvaden-wordmark-Bmb8qKEH.png" alt="ORVADEN" />
         <p>Practical tools. Serious standards.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="../#apps">Apps</a>
-        <a href="./">Shop</a>
-        <a href="../#mission">Mission</a>
-        <a href="../support/">Support</a>
-        <a href="../privacy/">Privacy</a>
-        
-      <button type="button" data-orvaden-privacy-settings hidden>Privacy Settings</button></nav>
+        <a href="/">Home</a>
+        <a href="/apps/">Apps</a>
+        <a href="/shop/" aria-current="page">Shop</a>
+        <a href="/about/">About</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <button type="button" data-orvaden-privacy-settings hidden>Privacy Settings</button>
+      </nav>
       <div class="footer-meta">
         <span>Veteran-owned</span>
         <span>© 2026 Orvaden, LLC.</span>

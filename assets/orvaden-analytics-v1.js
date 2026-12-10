@@ -19,6 +19,7 @@
   const GRANTED = Object.freeze({ ...DENIED, analytics_storage: 'granted' });
   // Fixed public routes and labels; never forward arbitrary page paths or document titles.
   const ROUTES = Object.freeze({
+    '/apps/': 'ORVADEN Apps', '/about/': 'About ORVADEN',
     '/': 'ORVADEN', '/shop/': 'ORVADEN Shop', '/contact/': 'ORVADEN Contact',
     '/support/': 'ORVADEN Product Support', '/privacy/': 'ORVADEN Privacy',
     '/orvaden-check/support/': 'Orvaden Check Support', '/orvaden-check/privacy/': 'Orvaden Check Privacy',
@@ -116,7 +117,7 @@
   function cleanAddress() {
     // Avoid exposing raw query strings even to Google's own automatic collection logic.
     // Only existing homepage navigation fragments survive. Campaign codes are read first.
-    const safeAnchor = (path === '/' && ['#apps','#mission','#foundation','#main'].includes(location.hash)) || (path === '/privacy/' && location.hash === '#website-analytics');
+    const safeAnchor = (path === '/' && ['#apps','#mission','#foundation','#main'].includes(location.hash)) || (path === '/about/' && ['#foundation','#mission','#main'].includes(location.hash)) || (path === '/apps/' && location.hash === '#main') || (path === '/privacy/' && location.hash === '#website-analytics');
     const hash = safeAnchor ? location.hash : '';
     const clean = location.pathname + hash;
     if (location.search || location.hash !== hash) {

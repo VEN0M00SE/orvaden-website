@@ -5,7 +5,7 @@
   <meta name="referrer" content="strict-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#17191b" />
-  <meta name="description" content="ORVADEN creates focused software for real work, real life, and the people responsible for keeping things moving." />
+  <meta name="description" content="ORVADEN builds practical software and develops physical products for real-world use. Explore our apps and veteran-owned company." />
   <title>ORVADEN | Practical Tools. Serious Standards.</title>
   <link rel="icon" type="image/png" href="/assets/forged-o-C-qreNV_.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,13 +17,14 @@
   <link rel="stylesheet" href="/assets/orvaden-analytics-v1.css" />
   <script defer src="/assets/orvaden-analytics-v1.js"></script>
   <link rel="stylesheet" href="/assets/orvaden-graphite-v8.css?v=teaser2" />
+  <link rel="stylesheet" href="/assets/orvaden-navigation-v9.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" data-header>
     <div class="header-inner frame">
-      <a class="brand" href="./" aria-label="ORVADEN home">
+      <a class="brand" href="/" aria-label="ORVADEN home">
         <img src="/assets/orvaden-wordmark-Bmb8qKEH.png" alt="ORVADEN" />
       </a>
 
@@ -32,14 +33,14 @@
       </button>
 
       <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation" data-nav>
-        <a href="#apps">Apps</a><a href="shop/">Shop</a>
-        <a href="#mission">Mission</a>
-        <a href="support/">Support</a>
-        <a href="privacy/">Privacy</a>
-        
+        <a href="/" aria-current="page">Home</a>
+        <a href="/apps/">Apps</a>
+        <a href="/shop/">Shop</a>
+        <a href="/about/">About</a>
+        <a href="/support/">Support</a>
       </nav>
 
-      <a class="header-cta" href="#apps">Explore Apps <span aria-hidden="true">→</span></a>
+      <a class="header-cta" href="/apps/">Explore Apps <span aria-hidden="true">→</span></a>
     </div>
   </header>
 
@@ -48,12 +49,11 @@
       <div class="hero-backdrop" aria-hidden="true"></div>
       <div class="hero-grid frame">
         <div class="hero-copy">
-          <p class="eyebrow">Practical by design.</p>
           <h1 id="hero-title"><span>Real problems.</span><strong>Better tools.</strong></h1>
           <p class="hero-lede">ORVADEN builds software and physical products engineered to be useful, reliable, and easy to understand.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#apps">Explore Apps <span aria-hidden="true">→</span></a>
-            <a class="button button-secondary" href="#mission">Our Mission</a>
+            <a class="button button-primary" href="/apps/">Explore Apps <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="/about/">About ORVADEN</a>
           </div>
         </div>
 
@@ -72,11 +72,10 @@
 
     <section id="apps" class="apps" aria-labelledby="apps-title">
       <div class="frame apps-inner">
-        <header class="section-heading">
-          <p class="eyebrow">Our apps</p>
-          <h2 id="apps-title">Purpose-built for real life.</h2>
-          <p>Focused software designed to make work and life easier.</p>
-        </header>
+        <div class="v9-heading-row">
+          <header class="section-heading"><h2 id="apps-title">Our apps</h2></header>
+          <a class="v9-link" href="/apps/">View catalog <span aria-hidden="true">→</span></a>
+        </div>
 
         <div id="orvaden-app-rail" class="product-grid product-rail">
           <article class="product product-check product-live">
@@ -132,26 +131,19 @@
       </div>
     </section>
 
-    <section id="mission" class="mission" aria-labelledby="mission-title">
-      <div class="frame mission-layout">
-        <div class="mission-heading">
-          <p class="eyebrow">Our mission</p>
-          <h2 id="mission-title">Simple. Reliable.<br />Purpose-built.</h2>
-        </div>
-        <div class="mission-copy">
-          <p>We create tools that reduce friction, organize what matters, and perform reliably when people depend on them.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="foundation" class="foundation" aria-labelledby="foundation-title">
-      <div class="foundation-backdrop" aria-hidden="true"></div>
-      <div class="frame foundation-inner">
-        <div class="foundation-copy">
-          <p class="eyebrow">Our foundation</p>
-          <h2 id="foundation-title">Built from service.<br />Designed for the real world.</h2>
-          <p>Veteran-owned. Creating practical technology around problems worth solving.</p>
-        </div>
+        <section class="v9-home-links" aria-label="More about ORVADEN">
+      <div class="frame v9-home-links-inner">
+        <article class="v9-home-link">
+          <h2>Physical products</h2>
+          <p>Currently in development.</p>
+          <a class="v9-link" href="/shop/">Visit Shop <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="v9-home-link" id="mission">
+          <span id="foundation" aria-hidden="true"></span>
+          <h2>About ORVADEN</h2>
+          <p>Independent. Veteran-owned.</p>
+          <a class="v9-link" href="/about/">About the company <span aria-hidden="true">→</span></a>
+        </article>
       </div>
     </section>
   </main>
@@ -163,18 +155,21 @@
         <p>Practical tools. Serious standards.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="#apps">Apps</a><a href="shop/">Shop</a>
-        <a href="#mission">Mission</a>
-        <a href="support/">Support</a>
-        <a href="privacy/">Privacy</a>
-        
-      <button type="button" data-orvaden-privacy-settings hidden>Privacy Settings</button></nav>
+        <a href="/" aria-current="page">Home</a>
+        <a href="/apps/">Apps</a>
+        <a href="/shop/">Shop</a>
+        <a href="/about/">About</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <button type="button" data-orvaden-privacy-settings hidden>Privacy Settings</button>
+      </nav>
       <div class="footer-meta">
         <span>Veteran-owned</span>
         <span>© 2026 Orvaden, LLC.</span>
       </div>
     </div>
   </footer>
+
 
 
   <script>
@@ -203,6 +198,9 @@
       if (total <= visible) {
         thumb.style.width = '100%';
         thumb.style.transform = 'translateX(0)';
+        bar.setAttribute('aria-valuemin', '0');
+        bar.setAttribute('aria-valuemax', '0');
+        bar.setAttribute('aria-valuenow', '0');
         return;
       }
 
@@ -255,7 +253,13 @@
       dragging = false;
     }
 
-    bar.addEventListener('pointerup', stopDrag);
+    bar.addEventListener('keydown', e => {
+      const actions = {ArrowLeft: -160, ArrowRight: 160, PageUp: -rail.clientWidth, PageDown: rail.clientWidth};
+      if (e.key === 'Home') { e.preventDefault(); rail.scrollLeft = 0; }
+      else if (e.key === 'End') { e.preventDefault(); rail.scrollLeft = maxScroll(); }
+      else if (Object.prototype.hasOwnProperty.call(actions, e.key)) { e.preventDefault(); rail.scrollLeft += actions[e.key]; }
+    });
+        bar.addEventListener('pointerup', stopDrag);
     bar.addEventListener('pointercancel', stopDrag);
 
     rail.addEventListener('scroll', updateScrollbar, { passive: true });
@@ -264,6 +268,5 @@
     requestAnimationFrame(updateScrollbar);
   })();
   </script>
-
 </body>
 </html>
