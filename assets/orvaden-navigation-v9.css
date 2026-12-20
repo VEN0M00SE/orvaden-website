@@ -79,3 +79,98 @@
 }
 
 .v9-visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+
+
+/* ORVADEN Android pre-launch placeholder */
+.product-live .app-store-row {
+  display: flex !important;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: auto;
+}
+
+.product-live .app-store-row .store-button {
+  margin: 0 !important;
+  flex: 0 0 auto;
+}
+
+.product-live .android-coming-soon {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 120px;
+  height: 40px;
+  box-sizing: border-box;
+  padding: 4px 7px;
+  margin: 0 !important;
+  border: 1px solid #62666a;
+  border-radius: 6px;
+  background: #303336;
+  color: #a6aaad !important;
+  cursor: default;
+  flex: 0 0 auto;
+}
+
+.product-live .android-coming-soon svg {
+  width: 20px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.product-live .android-badge-copy {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.1;
+}
+
+.product-live .android-badge-copy small {
+  font-size: 8px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.product-live .android-badge-copy strong {
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ORVADEN homepage store badge alignment */
+#orvaden-app-rail .product-live .app-store-row {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  gap: 10px !important;
+  margin-top: auto !important;
+}
+
+#orvaden-app-rail .product-live .app-store-row > * {
+  flex: 0 0 auto !important;
+  width: 120px !important;
+  max-width: 120px !important;
+  margin: 0 !important;
+}
+
+#orvaden-app-rail .app-store-row .app-store-badge img {
+  width: 120px !important;
+  height: 40px !important;
+  object-fit: contain;
+}
+
+@media (max-width: 480px) {
+  #orvaden-app-rail .product-live .app-store-row {
+    flex-wrap: wrap !important;
+  }
+}
